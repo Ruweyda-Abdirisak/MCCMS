@@ -1,0 +1,196 @@
+/* =====================================
+   MCCMS LOGIN PAGE - MODERN DESIGN
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #2563eb;
+  --primary-dark: #102b50;
+  --background: #eaf4fc;
+  --text: #102b50;
+  --muted: #777;
+  --border: #d8e2ee;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #eaf4fc, #d7e9fa);
+  min-height: 100vh;
+  color: var(--text);
+}
+
+/* LOGIN CONTAINER */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+/* LOGIN BOX */
+
+.login-box {
+  background: var(--white);
+  width: 100%;
+  max-width: 430px;
+  padding: 42px 38px;
+  border-radius: 18px;
+  border: 1px solid #e5edf6;
+  box-shadow: 0 15px 45px rgba(16, 43, 80, 0.12);
+  transition: 0.3s ease;
+}
+
+.login-box:hover {
+  box-shadow: 0 18px 50px rgba(16, 43, 80, 0.16);
+}
+
+/* LOGO */
+
+.logo {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.logo h1 {
+  color: var(--primary);
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+
+.logo p {
+  color: #718096;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* HEADINGS */
+
+.login-box h2 {
+  color: var(--primary-dark);
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 9px;
+}
+
+.subtitle {
+  color: var(--muted);
+  text-align: center;
+  font-size: 13px;
+  margin-bottom: 27px;
+  line-height: 1.5;
+}
+
+/* LABELS */
+
+.login-box label {
+  display: block;
+  color: #263f5e;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 17px 0 9px;
+}
+
+/* INPUTS */
+
+.login-box input {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  color: var(--text);
+  background: #fbfdff;
+  transition: 0.25s ease;
+}
+
+.login-box input::placeholder {
+  color: #a0adbb;
+}
+
+.login-box input:focus {
+  border-color: var(--primary);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* LOGIN BUTTON */
+
+.login-box button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 27px;
+  border: none;
+  border-radius: 9px;
+  background: var(--primary);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 5px 14px rgba(37, 99, 235, 0.2);
+}
+
+.login-box button:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(16, 43, 80, 0.2);
+}
+
+.login-box button:active {
+  transform: translateY(0);
+}
+
+/* ERROR MESSAGE */
+
+.error-message {
+  background: #fff0f0;
+  color: #b42332;
+  border: 1px solid #f4caca;
+  padding: 13px 15px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* FOOTER */
+
+.footer-text {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 27px;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 18px;
+  }
+
+  .login-box {
+    padding: 32px 23px;
+    border-radius: 14px;
+  }
+
+  .logo h1 {
+    font-size: 31px;
+  }
+
+  .login-box h2 {
+    font-size: 21px;
+  }
+}
